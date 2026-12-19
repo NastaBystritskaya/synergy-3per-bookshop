@@ -1,0 +1,11 @@
+target/
+data/
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+node_modules/
+src/main/frontend/generated/
+*.log
